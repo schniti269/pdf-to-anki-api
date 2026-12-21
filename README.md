@@ -35,8 +35,8 @@ This application was built to work with Apple Shortcuts, enabling users to share
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/PDFToAnkiApi.git
-cd PDFToAnkiApi
+git clone https://github.com/schniti269/pdf-to-anki-api.git
+cd pdf-to-anki-api
 
 # Install dependencies
 pip install -r requirements.txt
